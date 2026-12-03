@@ -32,7 +32,7 @@ Torque splitter
 
 A single driven axle with a differential connecting both wheels.
 
-<canvas id="fig1" class="img-responsive" width="224px" height="102px">
+<canvas id="fig1" width="224px" height="102px">
 <!-- width and height here must be the same as the canvas will have, being:
 	16 pixels per square in X
 	17 pixels per square in Y
@@ -67,7 +67,7 @@ H-Drive
 :	Wheels on each side of both axles are linked together. A single center differential connects
 	both sides.
 
-<canvas id="fig2" class="img-responsive" width="576px" height="289px">
+<canvas id="fig2" width="576px" height="289px">
 <!-- width and height here must be the same as the canvas will have, being:
 	16 pixels per square in X
 	17 pixels per square in Y
@@ -155,7 +155,7 @@ H-Drive and torque splitter at independent axle
 :	Second and third axles are side-linked to a single differential. Drive power goes to the first
 	axle. A torque splitter routes part of the power to the second-third linked axles.
 
-<canvas id="fig3-1" class="img-responsive" width="608px" height="357px">
+<canvas id="fig3-1" width="608px" height="357px">
 <!-- width and height here must be the same as the canvas will have, being:
 	16 pixels per square in X
 	17 pixels per square in Y
@@ -226,7 +226,7 @@ H-Drive and torque splitter at independent axle
 	else if (window.attachEvent) window.attachEvent('onload', drawCanvas);
 </script>
 
-<canvas id="fig3-2" class="img-responsive" width="608px" height="357px">
+<canvas id="fig3-2" width="608px" height="357px">
 <!-- width and height here must be the same as the canvas will have, being:
 	16 pixels per square in X
 	17 pixels per square in Y
@@ -309,7 +309,7 @@ Full H-Drive
 :	Wheels on each side of all axles are linked together. A single center differential connects both
 	sides.
 
-<canvas id="fig4-1" class="img-responsive" width="432px" height="374px">
+<canvas id="fig4-1" width="432px" height="374px">
 <!-- width and height here must be the same as the canvas will have, being:
 	16 pixels per square in X
 	17 pixels per square in Y
@@ -357,7 +357,7 @@ Full H-Drive
 	else if (window.attachEvent) window.attachEvent('onload', drawCanvas);
 </script>
 
-<canvas id="fig4-2" class="img-responsive" width="640px" height="374px">
+<canvas id="fig4-2" width="640px" height="374px">
 <!-- width and height here must be the same as the canvas will have, being:
 	16 pixels per square in X
 	17 pixels per square in Y

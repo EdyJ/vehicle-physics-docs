@@ -16,82 +16,17 @@
 	}
 
 
-/*	Hides the prev, next and github links when browser width is between 992 and 1200px.
+/*	Hides the prev and next links when browser width is between 992 and 1200px.
 	Leaves Search visible only.
 */
 
 @media (min-width: 992px) and (max-width: 1199px)
 	{
-	.nav.navbar-nav.navbar-right li:last-child,
-	.nav.navbar-nav.navbar-right li:nth-last-child(2)
-	/*
-	EDY: This must be removed for leaving Search visible when disabling GitHub repo in the yml.
-	,
-	.nav.navbar-nav.navbar-right li:nth-last-child(3) */
+	.navbar-nav.ml-auto li:last-child,
+	.navbar-nav.ml-auto li:nth-last-child(2)
 		{
 		display: none;
 		}
-	}
-
-
-/*	Hides the entire right navbar, including the search button, below 992px.
-	Will reappear in the menu below 768px.
-*/
-
-@media (min-width: 768px) and (max-width: 991px)
-	{
-	.nav.navbar-nav.navbar-right
-		{
-		display: none;
-		}
-	}
-
-
-/*	Top-Down mobile menu:
-	- Hides the GitHub link.
-	- Moves the Search, Next, Prev links to the right.
-	- Fixes the max height of the nav menu for preventing scrollbar when everything is folded.
-	- Sub-menu links too close together, increased line height.
-*/
-
-@media (max-width: 767px)
-	{
-	.nav.navbar-nav.navbar-right li:last-child
-		{
-		display: none;
-		}
-
-	.nav.navbar-nav.navbar-right
-		{
-		text-align: right;
-		margin-right: 15px;
-		}
-
-	.navbar-collapse
-		{
-		max-height: 345px;
-		}
-
-	.navbar-nav .open .dropdown-menu > li > a
-		{
-    	line-height: 30px;
-		padding-left: 40px;
-		}
-	}
-
-
-/* Links too close at menu and sidebar
-*/
-
-.dropdown-menu > li > a
-	{
-	padding: 6px 20px;
-	}
-
-
-.bs-sidebar .nav > li > a
-	{
-	padding: 7px 20px;
 	}
 
 
@@ -115,17 +50,6 @@ ol ul
 	}
 
 
-/*	Reduce the giant size of the upper and lower margins of the nav in compressed mode
-	(when it's not displayed as sidebar)
-*/
-
-.bs-sidenav
-	{
-    margin-top: 10px;
-    margin-bottom: 10px;
-	}
-
-
 /*	H5 in bold
 	(it's barely perceptible as header now)
 */
@@ -136,7 +60,7 @@ h5, .h5
 	}
 
 
-/* 	Fix exagerated padding at the bottom of the content column (was 100px)
+/* 	Padding at the bottom of the content column
 */
 
 div.col-md-9
@@ -176,6 +100,15 @@ div.col-md-9
 	.navbar-dark .navbar-nav > li > .nav-link:focus
 		{
 		box-shadow: 0 -8px 0 #178acc, 0 8px 0 #178acc;
+		}
+	}
+
+@media (max-width: 991px)
+	{
+	.navbar-dark .navbar-nav .nav-link
+		{
+		padding-left: 15px;
+		padding-right: 15px;
 		}
 	}
 

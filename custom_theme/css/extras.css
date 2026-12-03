@@ -33,7 +33,9 @@ kbd
 canvas
 	{
 	background-color: transparent;
+	display: block;			/* For centered */
 	margin: 20px auto;
+	max-width: 100%;		/* For responsive */
 	}
 
 

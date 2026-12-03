@@ -1,4 +1,4 @@
-$(document).on('ready', function()
+$(function()
 {
   $(".slider").slick(
   {
