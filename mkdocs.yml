@@ -5,7 +5,6 @@ site_url: https://vehiclephysics.com/
 # repo_url: https://github.com/EdyJ/vehicle-physics-docs
 
 strict: true
-google_analytics: [ 'UA-58719504-1', 'auto' ]
 
 theme:
   name: mkdocs

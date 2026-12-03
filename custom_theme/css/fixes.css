@@ -145,6 +145,70 @@ div.col-md-9
 	}
 
 
+/*	Header texts: solid white with a subtle shadow
+*/
+
+.navbar-dark .navbar-brand,
+.navbar-dark .navbar-nav .nav-link
+	{
+	color: #fff;
+	text-shadow: 0 1px 0 rgba(0,0,0,0.1);
+	}
+
+
+/*	Header buttons highlighted for the current section, on hover, and while their menu is open.
+	The shadow extends the highlight to the full header height when the menu is expanded.
+*/
+
+.navbar-dark .navbar-nav > .active > .nav-link,
+.navbar-dark .navbar-nav > .show > .nav-link,
+.navbar-dark .navbar-nav > li > .nav-link:hover,
+.navbar-dark .navbar-nav > li > .nav-link:focus
+	{
+	background-color: #178acc;
+	}
+
+@media (min-width: 992px)
+	{
+	.navbar-dark .navbar-nav > .active > .nav-link,
+	.navbar-dark .navbar-nav > .show > .nav-link,
+	.navbar-dark .navbar-nav > li > .nav-link:hover,
+	.navbar-dark .navbar-nav > li > .nav-link:focus
+		{
+		box-shadow: 0 -8px 0 #178acc, 0 8px 0 #178acc;
+		}
+	}
+
+
+/*	Link and heading colors
+*/
+
+a
+	{
+	color: #1f7fb6;
+	}
+
+a:hover, a:focus
+	{
+	color: #105d8b;
+	}
+
+.alert-info a
+	{
+	color: #0f5a85;
+	}
+
+.alert-info a:hover, .alert-info a:focus
+	{
+	color: #0a4060;
+	}
+
+h1, h2, h3, h4, h5, h6
+	{
+	color: #317eac;
+	}
+
+
 /*	Prevent source code wordwrap
 */
 

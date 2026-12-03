@@ -78,11 +78,11 @@ pre code {
 }
 
 a > code {
-    color: #2fa4e7;
+    color: #1f7fb6;
 }
 
 a > code:hover, a > code:focus {
-    color: #157ab5;
+    color: #105d8b;
 }
 
 /*
@@ -108,6 +108,7 @@ a > code:hover, a > code:focus {
     padding-top:    10px;
     padding-bottom: 10px;
     border-radius: 5px;
+    width: 100%;
 }
 
 /* All levels of nav */
@@ -121,9 +122,9 @@ a > code:hover, a > code:focus {
     text-decoration: none;
     border-right: 1px solid;
 }
-.bs-sidebar .nav > .active > a,
-.bs-sidebar .nav > .active:hover > a,
-.bs-sidebar .nav > .active:focus > a {
+.bs-sidebar .nav > li > a.active,
+.bs-sidebar .nav > li > a.active:hover,
+.bs-sidebar .nav > li > a.active:focus {
     font-weight: bold;
     background-color: transparent;
     border-right: 1px solid;
