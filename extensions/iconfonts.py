@@ -1,5 +1,14 @@
 """
 IconFonts Extension for Python-Markdown
+
+Based on https://github.com/MadLittleMods/markdown-icons, ported to the Python-Markdown 3 API.
+
+Syntax, with prefix "fa-" and base "fa":
+
+    &fa-check;              <i aria-hidden="true" class="fa fa-check"></i>
+    &fa-warning:lg;         <i aria-hidden="true" class="fa fa-warning fa-lg"></i>
+    &fa-spinner:lg,spin;    <i aria-hidden="true" class="fa fa-spinner fa-lg fa-spin"></i>
+    &fa-check::red;         <i aria-hidden="true" class="fa fa-check red"></i>
 """
 
 import markdown
@@ -44,17 +53,8 @@ class IconFontsExtension(markdown.extensions.Extension):
         # This is the full regex we use. Only reason we have pieces above is to easily change the prefix to something custom
         icon_regex = "".join([icon_regex_start, prefix, icon_regex_end])
 
-        current_prio = 10
-        # _idx = md.inlinePatterns.get_index_for_name("reference")
-        prio = next(
-            (
-                prio.priority
-                for prio in md.inlinePatterns._priority
-                if prio.name == "reference"
-            )
-        )
-        if prio:
-            current_prio = prio + 10
+        # Between the built-in "escape" (180) and "reference" (170) inline patterns
+        current_prio = 175
 
         # Register the global one
         self.add_inline(
