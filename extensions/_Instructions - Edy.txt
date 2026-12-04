@@ -1,9 +1,8 @@
-Recommended: install the packages via pip:
+Install the packages via pip:
 
-	pip install https://github.com/MadLittleMods/markdown-icons/archive/master.zip
-	pip install https://github.com/mitya57/python-markdown-math/archive/master.zip
+	pip install -r requirements.txt
 
-Alternative: copy these files to <Python>\Lib\site-packages
+iconfonts is not available in PyPI. Make it visible to Python with either of these:
 
-	mdx_math.py
-	iconfonts.py
+	- Add this folder to the PYTHONPATH environment variable
+	- Copy iconfonts.py to <Python>\Lib\site-packages

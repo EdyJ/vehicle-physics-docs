@@ -5,12 +5,10 @@ site_url: https://vehiclephysics.com/
 # repo_url: https://github.com/EdyJ/vehicle-physics-docs
 
 strict: true
-google_analytics: [ 'UA-58719504-1', 'auto' ]
 
 theme:
   name: mkdocs
   custom_dir: 'custom_theme'
-  highlightjs: true
 
 # HighlightJS is being configured in (js/highlightjs-setup.js)
 
@@ -24,7 +22,7 @@ extra_css:
   - 'css/slick-theme.css'
   - 'css/slick-custom.css'
 extra_javascript:
-  - 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS_HTML'
+  - 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js?config=TeX-AMS_HTML'
   - 'js/fabric.custom.min.js'
   - 'js/texturecanvas.js'
   - 'js/imagegallery.js'
@@ -36,13 +34,12 @@ extra_javascript:
   - 'js/highlightjs-setup.js'
 
 # Extension instructions:
-# Install iconfonts and mdx_math from their master, or from the local files in the extensions folder.
-#
-# iconfonts
-#	- pip install https://github.com/MadLittleMods/markdown-icons/archive/master.zip
 #
 # mdx_math
-#	- pip install https://github.com/mitya57/python-markdown-math/archive/master.zip
+#	- Installed from requirements.txt (python-markdown-math)
+#
+# iconfonts
+#	- Not available in PyPI. See the instructions in the extensions folder.
 
 markdown_extensions:
   - extra

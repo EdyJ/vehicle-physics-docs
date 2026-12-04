@@ -110,7 +110,7 @@ $$
 
 Uses a custom build of Fabric.js that includes Text and Shadow modules.
 
-<canvas id="c" class="img-responsive" width="500px" height="300px">
+<canvas id="c" width="500px" height="300px">
 </canvas>
 <script type="text/javascript">
 	var drawCanvas = function ()
@@ -132,7 +132,7 @@ Uses a custom build of Fabric.js that includes Text and Shadow modules.
 
 And now our own texturecanvas.js helper using Fabric.js internally:
 
-<canvas id="fig1" class="img-responsive" width="300px" height="250px">
+<canvas id="fig1" width="300px" height="250px">
 </canvas>
 <script type="text/javascript">
 	var drawCanvas = function ()

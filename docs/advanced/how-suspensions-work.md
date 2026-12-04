@@ -24,7 +24,7 @@ When a wheel is lifted from the ground the suspension produces no force. At the 
 possible it also won't produce any force. As the spring gets more compressed, more force is
 produced proportionally to the _contact depth_:
 
-<canvas id="fig1" class="img-responsive" width="390px" height="320px">
+<canvas id="fig1" width="390px" height="320px">
 </canvas>
 <script type="text/javascript">
 	var drawCanvas = function()

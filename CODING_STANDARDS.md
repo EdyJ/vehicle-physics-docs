@@ -202,7 +202,7 @@ end
 </div>
 ```
 
-**Driveline canvas** (schematic axles/differentials): follow `docs/blocks/driveline.md` — `canvas.img-responsive` + `drivelinechartcanvas`, width/height comments (16 px × 17 px per grid unit), `drawCanvas` on `load`.
+**Driveline canvas** (schematic axles/differentials): follow `docs/blocks/driveline.md` — `canvas` + `drivelinechartcanvas`, width/height comments (16 px × 17 px per grid unit), `drawCanvas` on `load`.
 
 **Texture canvas** (2D sketches): `texturecanvas.js` pattern on `markdown-test.md` and advanced figures.
 

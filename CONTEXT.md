@@ -36,14 +36,13 @@ Editions and licensing differ by feature set; docs call out edition-specific fea
 |------|--------|
 | Generator | [MkDocs](https://www.mkdocs.org/) (classic `mkdocs` theme) |
 | Config | `mkdocs.yml` at repo root (`strict: true`) |
-| Custom theme | `custom_theme/` (extends base; Twitter cards, click-to-zoom modal, footer) |
+| Custom theme | `custom_theme/` (extends base; Twitter cards, click-to-zoom modal, footer, sidebar TOC in `toc.html`) |
 | Markdown extensions | `extra`, `admonition`, `iconfonts` (Font Awesome), `mdx_math` (MathJax `$`/`$$`), `toc` with permalink ` #` |
 | Highlighting | Built-in HighlightJS (not `codehilite`); languages limited to `cs` and `shell` via `custom_theme/js/highlightjs-setup.js` |
-| Math | MathJax 2.7.1 from CDN |
+| Math | MathJax 2.7.9 from CDN |
 | Diagrams | Mermaid 8 (CDN); custom Fabric.js canvases (`texturecanvas.js`, `drivelinechartcanvas.js`) |
 | UI extras | Slick carousels, ClickView lightbox |
-| Local extensions | `extensions/` — install notes for `iconfonts` and `mdx_math` (pip from GitHub or copy into site-packages) |
-| Analytics | Google Analytics UA-58719504-1 |
+| Local extensions | `extensions/` — `iconfonts.py` (not in PyPI) and its install notes |
 
 **Build / serve (typical MkDocs):**
 
@@ -125,7 +124,7 @@ Prefer root-relative internal links (`/section/page/`) so orphan pages still res
 
 ## Known gaps for agents
 
-- Exact MkDocs and Python package versions are not pinned in-repo (install instructions only for iconfonts / mdx_math).
-- Deploy/hosting steps are not defined here.
+- Package versions are pinned in `requirements.txt`; `iconfonts` is not in PyPI and lives in `extensions/`.
+- `Dockerfile` builds the site and packages it as a static web server image; `.github/workflows/docker.yml` publishes it to `ghcr.io` on every push to `master`. Deploying that image to the host is outside this repo.
 - VPP C# product source is **not** in this repository; code samples in docs are illustrative snippets only.
 - Some pages and images may lag the latest product UI; treat live Inspector labels in the current VPP package as authoritative when they disagree with a screenshot.
