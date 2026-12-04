@@ -2,7 +2,7 @@ name: Docker image
 
 on:
   push:
-    branches: [master, docker-deploy]
+    branches: [master]
     tags: ['v*']
   workflow_dispatch:
 
@@ -29,7 +29,6 @@ jobs:
           tags: |
             type=raw,value=latest,enable={{is_default_branch}}
             type=sha
-            type=ref,event=branch,enable=${{ github.ref_name != github.event.repository.default_branch }}
             type=ref,event=tag
 
       - uses: docker/build-push-action@v7
